@@ -1,0 +1,42 @@
+[
+  {
+    "id": "villager",
+    "name": "村人さん",
+    "emoji": "🧑",
+    "color": "#e0a070",
+    "walkSpeed": 60,
+    "spendMultiplier": 1.0,
+    "weight": 70,
+    "unlockShopLevel": 1
+  },
+  {
+    "id": "child",
+    "name": "こども",
+    "emoji": "🧒",
+    "color": "#f0c060",
+    "walkSpeed": 90,
+    "spendMultiplier": 0.7,
+    "weight": 25,
+    "unlockShopLevel": 1
+  },
+  {
+    "id": "merchant",
+    "name": "行商人",
+    "emoji": "🧓",
+    "color": "#9070d0",
+    "walkSpeed": 45,
+    "spendMultiplier": 1.8,
+    "weight": 8,
+    "unlockShopLevel": 2
+  },
+  {
+    "id": "noble",
+    "name": "貴族",
+    "emoji": "🤴",
+    "color": "#d0a0e0",
+    "walkSpeed": 50,
+    "spendMultiplier": 2.5,
+    "weight": 3,
+    "unlockShopLevel": 3
+  }
+]

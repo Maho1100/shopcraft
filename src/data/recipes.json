@@ -1,0 +1,38 @@
+[
+  {
+    "id": "wood_toy",
+    "name": "木のおもちゃ",
+    "emoji": "🪀",
+    "cost": { "wood": 2 },
+    "basePrice": 12,
+    "craftTimeMs": 0,
+    "unlockShopLevel": 1
+  },
+  {
+    "id": "stone_charm",
+    "name": "石の置物",
+    "emoji": "🗿",
+    "cost": { "stone": 2 },
+    "basePrice": 14,
+    "craftTimeMs": 0,
+    "unlockShopLevel": 1
+  },
+  {
+    "id": "wood_chair",
+    "name": "木の椅子",
+    "emoji": "🪑",
+    "cost": { "wood": 3, "stone": 1 },
+    "basePrice": 28,
+    "craftTimeMs": 0,
+    "unlockShopLevel": 2
+  },
+  {
+    "id": "stone_lantern",
+    "name": "石灯ろう",
+    "emoji": "🏮",
+    "cost": { "wood": 1, "stone": 3 },
+    "basePrice": 32,
+    "craftTimeMs": 0,
+    "unlockShopLevel": 3
+  }
+]

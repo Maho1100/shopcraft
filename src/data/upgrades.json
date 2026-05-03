@@ -1,0 +1,34 @@
+[
+  {
+    "id": "sign",
+    "kind": "sign",
+    "name": "看板",
+    "emoji": "🪧",
+    "levels": [
+      { "level": 1, "cost": 50, "effectValue": 1.5, "description": "客足が1.5倍に" },
+      { "level": 2, "cost": 200, "effectValue": 2.0, "description": "客足が2倍に" },
+      { "level": 3, "cost": 800, "effectValue": 3.0, "description": "客足が3倍に" }
+    ]
+  },
+  {
+    "id": "shelfSlot",
+    "kind": "shelfSlot",
+    "name": "陳列棚の追加",
+    "emoji": "🗄️",
+    "levels": [
+      { "level": 1, "cost": 80, "effectValue": 2, "description": "棚が2マスに" },
+      { "level": 2, "cost": 300, "effectValue": 3, "description": "棚が3マスに" }
+    ]
+  },
+  {
+    "id": "gatherSpeed",
+    "kind": "gatherSpeed",
+    "name": "採集の道具",
+    "emoji": "⛏️",
+    "levels": [
+      { "level": 1, "cost": 60, "effectValue": 0.7, "description": "採集が30%速く" },
+      { "level": 2, "cost": 250, "effectValue": 0.5, "description": "採集が50%速く" },
+      { "level": 3, "cost": 1000, "effectValue": 0.3, "description": "採集が70%速く" }
+    ]
+  }
+]

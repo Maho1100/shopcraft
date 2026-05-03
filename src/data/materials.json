@@ -1,0 +1,16 @@
+[
+  {
+    "id": "wood",
+    "name": "木",
+    "emoji": "🪵",
+    "color": "#a07040",
+    "gatherTimeMs": 5000
+  },
+  {
+    "id": "stone",
+    "name": "石",
+    "emoji": "🪨",
+    "color": "#8a8a8a",
+    "gatherTimeMs": 5000
+  }
+]

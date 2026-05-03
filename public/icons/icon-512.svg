@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#fff8e7"/>
+  <rect x="24" y="24" width="464" height="464" rx="72" fill="#f5deb3"/>
+  <path d="M80 256 L256 96 L432 256 L432 432 L80 432 Z" fill="#a87250" stroke="#5b3a1d" stroke-width="14"/>
+  <rect x="208" y="294" width="96" height="138" fill="#5b3a1d"/>
+  <circle cx="282" cy="368" r="8" fill="#f5deb3"/>
+  <rect x="112" y="282" width="76" height="76" fill="#bfe5f3" stroke="#5b3a1d" stroke-width="10"/>
+  <rect x="324" y="282" width="76" height="76" fill="#bfe5f3" stroke="#5b3a1d" stroke-width="10"/>
+  <rect x="160" y="56" width="192" height="60" rx="16" fill="#fffbe8" stroke="#5b3a1d" stroke-width="10"/>
+  <text x="256" y="98" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="36" fill="#5b3a1d">SHOP</text>
+</svg>
